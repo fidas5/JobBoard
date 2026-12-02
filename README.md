@@ -40,7 +40,6 @@ Les images sont conservées dans le répertoire [`images/`](images/).
 
 ### 1. Dashboard Eureka — CANDIDAT, JOB et CANDITATURE
 
-**À ajouter :** placer la capture du dashboard montrant les trois services **UP** dans `screenshots/eureka-dashboard.png`.
 
 <p align="center">
   <img src="images/eureka-dashboard.png" alt="Dashboard Eureka - JobBoard" width="900">
